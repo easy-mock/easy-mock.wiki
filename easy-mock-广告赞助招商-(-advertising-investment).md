@@ -10,9 +10,13 @@ github 地址：https://github.com/easy-mock/easy-mock
 
 # 数据
 Github：star  3187；fork 357；issues 110；
+
 系统数据（12月6日 下午5点）：登陆后可以随时查看：https://easy-mock.com/dashboard
+
 ![](https://img.souche.com/test/8172d0593be8d8796e134b9f8d9a35e6.jpg)
+
 百度数据（12月6日 下午5点：
+
 ![](https://img.souche.com/test/2d655e99a44f268d3abe777313ad15e5.jpg)
 
 # 权益
