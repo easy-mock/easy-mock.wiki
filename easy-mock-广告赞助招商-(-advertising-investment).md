@@ -13,7 +13,7 @@ Github：star  3187；fork 357；issues 110；
 
 系统数据（12月6日 下午5点）：登陆后可以随时查看：https://easy-mock.com/dashboard
 
-![](https://img.souche.com/test/8172d0593be8d8796e134b9f8d9a35e6.jpg)
+![](http://img.souche.com/test/ebc6cab3ac26a13afdf1820ce1fb044b.jpg)
 
 百度数据（12月6日 下午5点：
 
